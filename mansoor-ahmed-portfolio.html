@@ -1,0 +1,1060 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Mansoor Ahmed (MCSE) — Website & SEO Specialist targeting Tier 1 markets, USA first. Low-competition niche research, WordPress builds, technical SEO, keyword research and content publishing for US search volume and US traffic. Founder and editor of PulseViewer, MySeniorPetCare, FilamentGuideLab and PakJobHub." />
+<link rel="icon" href="data:," />
+<title>Mansoor Ahmed — Website &amp; SEO Specialist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d0d0c; --bg-2:#141413; --card:#1b1b1a; --card-2:#222220;
+    --cream:#f1e9d8; --cream-dim:#c9c0ab; --muted:#9a958a;
+    --accent:#ff4c1f; --accent-soft:rgba(255,76,31,.14);
+    --line:rgba(241,233,216,.14); --line-strong:rgba(241,233,216,.28);
+    --green:#37d67a;
+    --serif:"DM Serif Display",Georgia,serif;
+    --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --mono:"IBM Plex Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;overflow-x:hidden}
+  body{
+    margin:0;background:var(--bg);color:var(--cream);
+    font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    padding-bottom:calc(46px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  }
+  ::selection{background:var(--accent);color:#fff}
+  a{color:inherit}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+  .serif{font-family:var(--serif);font-weight:400}
+  .accent-i{font-family:var(--serif);font-style:italic;color:var(--accent);font-weight:400}
+  .mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.14em;font-size:11.5px}
+
+  /* ---------- preloader ---------- */
+  .preloader{
+    position:fixed;inset:0;z-index:100;background:var(--bg);
+    display:grid;place-items:center;text-align:center;
+    overflow:hidden;padding:0 20px;max-width:100vw;
+    animation:pre-out .4s ease .5s forwards;
+  }
+  .preloader>div{max-width:100%;min-width:0}
+  .preloader .name{font-family:var(--serif);font-size:clamp(34px,9vw,72px);line-height:1;overflow-wrap:break-word}
+  .preloader .name em{color:var(--accent)}
+  .preloader .bar{width:min(280px,60vw);height:2px;background:var(--line);margin:26px auto 14px;overflow:hidden}
+  .preloader .bar i{display:block;height:100%;width:0;background:var(--accent);animation:pre-bar .5s ease forwards}
+  .preloader .mono{color:var(--muted)}
+  .preloader .rec{color:var(--accent)}
+  @keyframes pre-bar{to{width:100%}}
+  @keyframes pre-out{to{opacity:0;visibility:hidden}}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none!important;animation:none!important}
+    .preloader{display:none}
+    .reveal{opacity:1!important;transform:none!important}
+    .marquee-track{transform:none!important}
+  }
+
+  /* ---------- cursor ring (desktop) ---------- */
+  .cursor-ring{
+    position:fixed;left:0;top:0;width:34px;height:34px;border:1px solid var(--line-strong);
+    border-radius:50%;pointer-events:none;z-index:90;display:none;
+    transform:translate(-50%,-50%);
+  }
+  .cursor-ring::after{content:"";position:absolute;left:50%;top:50%;width:5px;height:5px;border-radius:50%;background:var(--accent);transform:translate(-50%,-50%)}
+  @media (pointer:fine){ .cursor-ring{display:block} }
+
+  /* ---------- header ---------- */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:50;
+    background:linear-gradient(to bottom,rgba(13,13,12,.92),rgba(13,13,12,.72) 70%,transparent);
+    backdrop-filter:blur(8px);
+  }
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+  .logo{font-family:var(--serif);font-size:30px;text-decoration:none;line-height:1;min-height:44px;display:flex;align-items:center}
+  .logo .dot{color:var(--accent)}
+  nav.main{display:flex;gap:6px;align-items:center}
+  nav.main a{text-decoration:none;font-weight:600;font-size:14.5px;color:var(--cream-dim);padding:10px 13px;border-radius:999px}
+  nav.main a:hover{color:var(--cream);background:rgba(241,233,216,.07)}
+  .pill-btn{
+    display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:12px 24px;
+    border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;
+    border:1px solid transparent;cursor:pointer;font-family:inherit;
+    transition:transform .18s ease,background .18s ease,border-color .18s ease;
+  }
+  .pill-btn:hover{transform:translateY(-2px)}
+  .pill-btn:active{transform:translateY(0)}
+  .pill-btn.solid{background:var(--cream);color:#141310}
+  .pill-btn.solid::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+  .pill-btn.outline{background:transparent;border-color:var(--line-strong);color:var(--cream)}
+  .pill-btn.outline:hover{border-color:var(--cream)}
+  header .pill-btn{min-height:44px;padding:9px 20px;font-size:14px}
+  @media (max-width:820px){ nav.main a:not(.keep){display:none} }
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;
+    padding:130px 0 70px;overflow:hidden;
+    background:
+      radial-gradient(900px 520px at 78% 8%,rgba(255,76,31,.10),transparent 60%),
+      radial-gradient(700px 500px at 8% 90%,rgba(241,233,216,.05),transparent 60%),
+      var(--bg);
+  }
+  .hero::before{ /* faint vertical grid */
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:repeating-linear-gradient(to right,transparent 0,transparent calc(100%/6 - 1px),rgba(241,233,216,.045) calc(100%/6 - 1px),rgba(241,233,216,.045) calc(100%/6));
+  }
+  .corner{position:absolute;width:26px;height:26px;border:1px solid var(--line-strong);pointer-events:none}
+  .corner.tl{top:96px;left:22px;border-right:0;border-bottom:0}
+  .corner.tr{top:96px;right:22px;border-left:0;border-bottom:0}
+  .corner.bl{bottom:26px;left:22px;border-right:0;border-top:0}
+  .corner.br{bottom:26px;right:22px;border-left:0;border-top:0}
+  .hero-meta{position:absolute;top:104px;right:clamp(20px,5vw,64px);text-align:right;color:var(--muted);line-height:1.9}
+  .hero-meta .rec{color:var(--accent)}
+  @media (max-width:820px){ .hero-meta{display:none} .corner{display:none} }
+
+  .hero-tiles{ /* curved collage strip of his own sites */
+    position:absolute;left:50%;top:44%;width:150vmax;max-width:none;
+    transform:translate(-50%,-50%) rotate(-4deg);
+    display:flex;gap:18px;justify-content:center;pointer-events:none;
+    opacity:.5;filter:saturate(.92);
+  }
+  .tile{
+    flex:0 0 clamp(210px,24vw,330px);aspect-ratio:16/10;border-radius:16px;
+    padding:18px;display:flex;flex-direction:column;justify-content:flex-end;
+    border:1px solid rgba(241,233,216,.16);color:#fff;overflow:hidden;position:relative;
+  }
+  .tile .mono{font-size:10.5px;opacity:.85}
+  .tile b{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2.4vw,32px);line-height:1.05;margin-top:4px}
+  .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.55),transparent 55%)}
+  .tile>*{position:relative;z-index:1}
+  .tile:nth-child(1){transform:rotate(-7deg) translateY(38px)}
+  .tile:nth-child(2){transform:rotate(-3deg) translateY(6px)}
+  .tile:nth-child(3){transform:rotate(0deg) translateY(-8px)}
+  .tile:nth-child(4){transform:rotate(3deg) translateY(6px)}
+  .tile:nth-child(5){transform:rotate(7deg) translateY(38px)}
+  .g-pulse{background:linear-gradient(140deg,#123a5c,#0b7a5c)}
+  .g-pet{background:linear-gradient(140deg,#6e3410,#c96a1e)}
+  .g-fil{background:linear-gradient(140deg,#23272e,#54657c)}
+  .g-job{background:linear-gradient(140deg,#123f27,#1d7a4f)}
+  .g-seo{background:linear-gradient(140deg,#3a1408,#ff4c1f)}
+  .hero-shade{position:absolute;inset:0;background:radial-gradient(ellipse 72% 62% at 50% 52%,rgba(13,13,12,.88),rgba(13,13,12,.45) 62%,rgba(13,13,12,.15));pointer-events:none}
+
+  .hero-in{position:relative;z-index:2;text-align:left}
+  .avail-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
+  .avail{
+    display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line-strong);
+    border-radius:999px;padding:8px 16px;background:rgba(13,13,12,.55);
+  }
+  .avail .dot{width:8px;height:8px;border-radius:50%;background:var(--green);flex:none;box-shadow:0 0 0 4px rgba(55,214,122,.18)}
+  .avail-row .mono{color:var(--cream-dim)}
+  h1{
+    font-family:var(--serif);font-weight:400;margin:26px 0 0;
+    font-size:clamp(58px,11.5vw,164px);line-height:.96;letter-spacing:-.01em;
+  }
+  h1 .line{display:block}
+  h1 em{font-style:italic;color:var(--accent)}
+  .hero-bottom{
+    display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;
+    gap:26px;margin-top:44px;
+  }
+  .hero-intro{max-width:520px;font-size:clamp(16.5px,2vw,19px);color:var(--cream-dim);margin:0}
+  .hero-intro strong{color:var(--cream)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+  .scroll-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);color:var(--muted);text-align:center;z-index:2}
+  .scroll-hint::after{content:"";display:block;width:1px;height:34px;background:linear-gradient(var(--accent),transparent);margin:8px auto 0}
+  @media (max-width:1240px){ .scroll-hint{display:none} }
+  @media (max-width:820px){ .hero{padding-top:112px} }
+
+  /* ---------- marquee ---------- */
+  .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:20px 0;background:var(--bg)}
+  .marquee-track{display:flex;gap:44px;width:max-content;align-items:center;animation:marquee 30s linear infinite}
+  .marquee:hover .marquee-track{animation-play-state:paused}
+  .marquee-track span{font-family:var(--serif);font-size:clamp(34px,5vw,58px);line-height:1;white-space:nowrap}
+  .marquee-track .outline{font-style:italic;color:transparent;-webkit-text-stroke:1px var(--cream-dim)}
+  .marquee-track .star{color:var(--accent);font-size:clamp(20px,3vw,30px)}
+  @keyframes marquee{to{transform:translateX(-50%)}}
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(80px,11vw,140px) 0 0;position:relative}
+  .sec-label{display:flex;align-items:center;gap:16px;color:var(--muted)}
+  .sec-label .no{color:var(--accent)}
+  .sec-label::after{content:"";flex:1;height:1px;background:var(--line)}
+  h2{
+    font-family:var(--serif);font-weight:400;margin:26px 0 0;
+    font-size:clamp(44px,7vw,92px);line-height:1.02;letter-spacing:-.01em;max-width:14ch;
+  }
+  h2 em{font-style:italic;color:var(--accent)}
+  .sec-intro{color:var(--muted);max-width:560px;font-size:17px;margin:22px 0 0}
+  .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  /* about */
+  .statement{
+    font-family:var(--serif);font-size:clamp(34px,5.4vw,68px);line-height:1.14;
+    max-width:20ch;margin:34px 0 0;
+  }
+  .statement em{font-style:italic;color:var(--accent)}
+  .statement .dim{color:#4c4a44}
+  .about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(30px,6vw,90px);margin-top:64px;align-items:start}
+  .about-grid>*,.niche-layout>*,.svc-grid>*,.steps>*{min-width:0}
+  @media (max-width:860px){ .about-grid{grid-template-columns:minmax(0,1fr)} }
+  .about-copy p{color:var(--cream-dim);font-size:17px;margin:0 0 18px;max-width:52ch}
+  .about-copy strong{color:var(--cream)}
+  .cred{display:flex;gap:16px;align-items:center;margin-top:30px;padding-top:26px;border-top:1px solid var(--line)}
+  .cred .badge{
+    flex:none;width:56px;height:56px;border-radius:16px;background:var(--cream);color:#141310;
+    display:grid;place-items:center;font-family:var(--serif);font-size:19px;
+  }
+  .cred b{display:block;font-size:16px}
+  .cred span{color:var(--muted);font-size:14px}
+  .stats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line)}
+  .stats>*{min-width:0}
+  .stat{padding:30px 26px 30px 0;border-bottom:1px solid var(--line)}
+  .stat:nth-child(even){padding-left:26px;border-left:1px solid var(--line)}
+  .stat b{font-family:var(--serif);font-weight:400;font-size:clamp(52px,6.5vw,86px);line-height:1;display:block}
+  .stat b i{font-style:normal;color:var(--accent)}
+  .stat span{display:block;margin-top:12px;color:var(--muted);font-family:var(--mono);text-transform:uppercase;letter-spacing:.14em;font-size:11px;line-height:1.7}
+
+  /* portfolio */
+  .filters{display:flex;flex-wrap:wrap;gap:9px;margin:44px 0 8px}
+  .chip{
+    min-height:42px;padding:9px 19px;border-radius:999px;border:1px solid var(--line-strong);
+    background:transparent;color:var(--cream-dim);font:inherit;font-weight:600;font-size:14px;cursor:pointer;
+    transition:background .18s ease,color .18s ease,border-color .18s ease;
+  }
+  .chip:hover{border-color:var(--cream);color:var(--cream)}
+  .chip[aria-pressed="true"]{background:var(--cream);color:#141310;border-color:var(--cream)}
+  .work-rail{
+    display:flex;gap:22px;overflow-x:auto;padding:30px 4px 26px;
+    scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--accent) transparent;
+    perspective:1200px;
+  }
+  .work-rail::-webkit-scrollbar{height:5px}
+  .work-rail::-webkit-scrollbar-thumb{background:var(--accent);border-radius:99px}
+  .work-rail::-webkit-scrollbar-track{background:var(--line)}
+  .work-card{
+    flex:0 0 min(620px,86vw);scroll-snap-align:start;
+    background:var(--bg-2);border:1px solid var(--line);border-radius:22px;overflow:hidden;
+    display:flex;flex-direction:column;
+    transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s ease;
+  }
+  .work-card:hover{transform:translateY(-8px) rotateX(1.2deg);border-color:var(--line-strong)}
+  .work-card[hidden]{display:none}
+  .browser-bar{
+    display:flex;align-items:center;gap:12px;padding:13px 18px;
+    border-bottom:1px solid var(--line);background:rgba(241,233,216,.03);
+  }
+  .browser-bar .dots{display:flex;gap:6px;flex:none}
+  .browser-bar .dots i{width:10px;height:10px;border-radius:50%;background:#3a3a37}
+  .browser-bar .dots i:first-child{background:var(--accent)}
+  .browser-bar .url{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .browser-bar .counter{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--muted);flex:none}
+  .browser-bar .counter b{color:var(--accent);font-weight:500}
+  .work-visual{
+    aspect-ratio:16/8.4;padding:26px;display:flex;flex-direction:column;justify-content:flex-end;
+    color:#fff;position:relative;overflow:hidden;
+  }
+  .work-visual::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.62),transparent 58%)}
+  .work-visual .ghost{
+    position:absolute;right:-8px;top:-34px;font-family:var(--serif);font-style:italic;
+    font-size:190px;line-height:1;color:rgba(255,255,255,.13);pointer-events:none;
+  }
+  .work-visual .mono{position:relative;z-index:1;opacity:.88}
+  .work-visual h3{position:relative;z-index:1;font-family:var(--serif);font-weight:400;font-size:clamp(36px,4.6vw,54px);line-height:1.02;margin:8px 0 0}
+  .work-body{padding:24px 26px 28px;display:flex;flex-direction:column;gap:15px;flex:1}
+  .work-body .role{color:var(--accent);font-family:var(--mono);text-transform:uppercase;letter-spacing:.14em;font-size:11px}
+  .work-body p{margin:0;color:var(--cream-dim);font-size:16px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+  .tag{font-size:12.5px;font-weight:600;border:1px solid var(--line-strong);border-radius:999px;padding:5px 13px;color:var(--cream-dim)}
+  .visit{
+    display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15.5px;
+    color:var(--cream);text-decoration:none;min-height:44px;align-self:flex-start;
+  }
+  .visit .arr{color:var(--accent);transition:transform .2s ease}
+  .visit:hover .arr{transform:translate(3px,-3px)}
+  .visit:hover{text-decoration:underline;text-underline-offset:5px}
+  @media (max-width:760px){
+    .work-rail{flex-direction:column;overflow:visible;scroll-snap-type:none;padding-left:0;padding-right:0}
+    .work-card{flex:none;width:100%}
+  }
+
+  /* services */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:54px}
+  @media (max-width:1020px){ .svc-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:640px){ .svc-grid{grid-template-columns:minmax(0,1fr)} }
+  .svc-card{
+    background:var(--card);border:1px solid var(--line);border-radius:22px;
+    padding:32px 28px;display:flex;flex-direction:column;gap:14px;min-height:320px;
+    transition:transform .3s cubic-bezier(.2,.7,.2,1),background .3s ease,border-color .3s ease;
+  }
+  .svc-card:hover{transform:translateY(-7px);background:var(--card-2);border-color:var(--line-strong)}
+  .svc-top{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+  .svc-top .num{font-family:var(--serif);font-size:34px;color:var(--accent);line-height:1}
+  .svc-top .mono{color:var(--muted)}
+  .svc-card h3{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.12;margin:6px 0 0}
+  .svc-card p{margin:0;color:var(--muted);font-size:15.5px}
+  .svc-card .tags{margin-top:auto}
+  .svc-cta{
+    text-align:center;font-family:var(--serif);font-size:clamp(34px,5.6vw,64px);
+    line-height:1.15;margin:76px auto 0;max-width:22ch;
+  }
+  .svc-cta em{font-style:italic;color:var(--accent)}
+  .svc-cta .pill-btn{margin-top:30px;font-family:var(--sans)}
+
+  /* niche research */
+  .niche-layout{display:grid;grid-template-columns:1fr 1.35fr;gap:clamp(30px,5vw,70px);margin-top:56px;align-items:start}
+  @media (max-width:960px){ .niche-layout{grid-template-columns:minmax(0,1fr)} }
+  .niche-copy p{color:var(--cream-dim);font-size:17px;margin:0 0 18px;max-width:52ch}
+  .niche-copy strong{color:var(--cream)}
+  .signals{margin-top:30px;border-top:1px solid var(--line)}
+  .signal{display:flex;gap:16px;align-items:baseline;padding:17px 2px;border-bottom:1px solid var(--line)}
+  .signal .arrow{color:var(--accent);font-family:var(--serif);font-size:20px;flex:none;width:22px}
+  .signal b{display:block;font-size:16px}
+  .signal span{color:var(--muted);font-size:14.5px}
+  .sheet{
+    background:var(--bg-2);border:1px solid var(--line-strong);border-radius:22px;overflow:hidden;
+  }
+  .sheet-head{
+    display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;
+    padding:18px 22px;border-bottom:1px solid var(--line);background:rgba(241,233,216,.03);
+  }
+  .sheet-head .mono{color:var(--muted)}
+  .sheet-head .locked{color:var(--accent)}
+  .sheet-row{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:14px;align-items:center;
+    padding:18px 22px;border-bottom:1px solid var(--line);
+  }
+  .sheet-row.head{padding:13px 22px;background:rgba(241,233,216,.02)}
+  .sheet-row.head span{font-family:var(--mono);text-transform:uppercase;letter-spacing:.12em;font-size:10.5px;color:var(--muted);line-height:1.6}
+  .sheet-row:last-of-type{border-bottom:0}
+  .masked{font-family:var(--mono);font-size:14px;letter-spacing:.18em;color:var(--cream-dim);white-space:nowrap}
+  .masked small{display:block;letter-spacing:.12em;font-size:10px;color:var(--muted);margin-top:5px;text-transform:uppercase}
+  .metric{font-weight:700;font-size:15px}
+  .metric small{display:block;font-weight:500;color:var(--muted);font-size:12.5px;margin-top:2px}
+  .metric .up{color:var(--green)}
+  .metric .down{color:var(--accent)}
+  .sheet-note{
+    padding:20px 22px 24px;border-top:1px solid var(--line);
+    color:var(--muted);font-size:15px;background:var(--accent-soft);
+  }
+  .sheet-note strong{color:var(--cream)}
+  .sheet-note .pill-btn{margin-top:16px}
+  @media (max-width:640px){
+    .sheet-row.head{display:none}
+    .sheet-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:20px}
+    .sheet-row .masked-cell{grid-column:1/-1;padding-bottom:4px;border-bottom:1px dashed var(--line)}
+    .metric::before{
+      content:attr(data-label);display:block;font-family:var(--mono);text-transform:uppercase;
+      letter-spacing:.12em;font-size:10px;color:var(--muted);margin-bottom:5px;font-weight:400;
+    }
+  }
+
+  /* philosophy */
+  .principles{margin-top:58px;border-top:1px solid var(--line)}
+  .principle{
+    display:grid;grid-template-columns:90px 1fr 1.25fr;gap:22px;align-items:baseline;
+    padding:34px 4px;border-bottom:1px solid var(--line);
+    transition:background .25s ease,padding-left .25s ease;
+  }
+  .principle:hover{background:rgba(241,233,216,.03);padding-left:16px}
+  .principle .num{font-family:var(--mono);color:var(--accent);font-size:14px}
+  .principle h3{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.4vw,38px);line-height:1.12;margin:0}
+  .principle h3 em{font-style:italic;color:var(--accent)}
+  .principle p{margin:0;color:var(--muted);font-size:16px;max-width:56ch}
+  @media (max-width:760px){
+    .principle{grid-template-columns:52px minmax(0,1fr)}
+    .principle p{grid-column:2}
+  }
+
+  /* workflow */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:54px}
+  @media (max-width:1020px){ .steps{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:560px){ .steps{grid-template-columns:minmax(0,1fr)} }
+  .step{border-top:2px solid var(--line-strong);padding:26px 4px 6px;position:relative}
+  .step::before{content:"";position:absolute;top:-2px;left:0;width:44px;height:2px;background:var(--accent)}
+  .step .num{font-family:var(--serif);font-size:56px;line-height:1;color:transparent;-webkit-text-stroke:1px var(--cream-dim)}
+  .step h3{font-family:var(--serif);font-weight:400;font-size:27px;margin:16px 0 8px}
+  .step h3 em{font-style:italic;color:var(--accent)}
+  .step p{margin:0;color:var(--muted);font-size:15.5px}
+  .toolkit{margin-top:64px}
+  .toolkit .mono{color:var(--muted)}
+  .tool-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .tool{
+    border:1px solid var(--line-strong);border-radius:999px;padding:10px 19px;
+    font-weight:600;font-size:14.5px;color:var(--cream-dim);
+    transition:border-color .2s ease,color .2s ease,transform .2s ease;
+  }
+  .tool:hover{border-color:var(--accent);color:var(--cream);transform:translateY(-2px)}
+
+  /* contact */
+  .contact{padding-bottom:20px}
+  .contact h2{max-width:16ch;font-size:clamp(52px,9vw,124px)}
+  .email-card{
+    margin-top:52px;background:var(--cream);color:#141310;border-radius:26px;
+    padding:clamp(28px,4.5vw,46px);display:flex;flex-wrap:wrap;align-items:center;
+    justify-content:space-between;gap:24px;
+  }
+  .email-card .mono{color:#7a7261}
+  .email-card .addr{
+    font-family:var(--serif);font-size:clamp(19px,4.4vw,46px);line-height:1.15;
+    margin-top:10px;word-break:break-all;
+  }
+  .email-card .addr em{font-style:italic;color:var(--accent)}
+  .copy-btn{
+    min-height:50px;padding:13px 26px;border-radius:999px;border:1px solid #141310;
+    background:#141310;color:var(--cream);font:inherit;font-weight:700;font-size:15px;cursor:pointer;
+    transition:transform .18s ease,background .18s ease;
+  }
+  .copy-btn:hover{transform:translateY(-2px);background:#2a2822}
+  .copy-status{font-size:14px;color:#5c5647;min-height:22px;margin-top:10px;font-weight:600}
+  .contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+
+  /* footer */
+  footer{margin-top:clamp(80px,11vw,130px);border-top:1px solid var(--line);padding:54px 0 40px;overflow:hidden}
+  .foot-name{
+    font-family:var(--serif);font-size:clamp(56px,12.5vw,176px);line-height:.98;
+    white-space:nowrap;letter-spacing:-.01em;
+  }
+  .foot-name em{font-style:italic;color:var(--accent)}
+  @media (max-width:640px){ .foot-name{white-space:normal} }
+  .foot-row{
+    display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center;justify-content:space-between;
+    margin-top:40px;color:var(--muted);
+  }
+  .foot-row .mono{font-size:11px}
+  .foot-links{display:flex;flex-wrap:wrap;gap:6px 8px}
+  .foot-links a{
+    color:var(--cream-dim);text-decoration:none;font-weight:600;font-size:14px;
+    padding:9px 12px;border-radius:999px;
+  }
+  .foot-links a:hover{color:var(--cream);background:rgba(241,233,216,.07)}
+  .local-time{display:inline-flex;align-items:center;gap:9px}
+  .local-time .dot{width:8px;height:8px;border-radius:50%;background:var(--green);flex:none}
+
+  /* ---------- bottom timeline ---------- */
+  .timeline{
+    position:fixed;left:0;right:0;bottom:0;z-index:60;
+    background:rgba(13,13,12,.9);backdrop-filter:blur(10px);
+    border-top:1px solid var(--line);
+    padding:9px clamp(16px,4vw,40px) calc(9px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    display:flex;align-items:center;gap:18px;
+  }
+  .timeline .tc{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--cream-dim);display:flex;align-items:center;gap:9px;flex:none}
+  .timeline .tc .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+  .timeline .track{position:relative;flex:1;height:22px}
+  .timeline .track::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--line-strong)}
+  .timeline .fill{position:absolute;left:0;top:50%;height:2px;width:0;background:var(--accent);transform:translateY(-50%)}
+  .timeline .marks{position:absolute;inset:0}
+  .timeline .mark{
+    position:absolute;top:50%;transform:translate(-50%,-50%);
+    font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;color:var(--muted);
+    text-decoration:none;padding:6px 4px;background:transparent;white-space:nowrap;
+  }
+  .timeline .mark::before{content:"";display:block;width:1px;height:8px;background:var(--line-strong);margin:0 auto 3px}
+  .timeline .mark:hover{color:var(--cream)}
+  @media (max-width:760px){ .timeline .mark span{display:none} .timeline .mark{padding:6px 2px} }
+</style>
+</head>
+<body>
+
+<div class="preloader" aria-hidden="true">
+  <div>
+    <div class="name">Mansoor <em>Ahmed</em></div>
+    <div class="bar"><i></i></div>
+    <div class="mono"><span class="rec">●</span> Website &amp; SEO Specialist</div>
+  </div>
+</div>
+
+<div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="#top" aria-label="Mansoor Ahmed — home">MA<span class="dot">.</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#work">Portfolio</a>
+      <a href="#services">Services</a>
+      <a href="#niches">Niche Research</a>
+      <a href="#workflow">Workflow</a>
+      <a class="pill-btn solid keep" href="#contact">Book a project</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <span class="corner tl" aria-hidden="true"></span>
+    <span class="corner tr" aria-hidden="true"></span>
+    <span class="corner bl" aria-hidden="true"></span>
+    <span class="corner br" aria-hidden="true"></span>
+    <div class="hero-meta mono" aria-hidden="true">
+      <div><span class="rec">●</span> Live — 4 sites</div>
+      <div>WordPress · SEO · KGR</div>
+      <div>Target market: Tier 1 (USA-first)</div>
+    </div>
+
+    <div class="hero-tiles" id="hero-tiles" aria-hidden="true">
+      <div class="tile g-pet"><span class="mono">myseniorpetcare.com</span><b>My Senior Pet Care</b></div>
+      <div class="tile g-pulse"><span class="mono">pulseviewer.com</span><b>PulseViewer</b></div>
+      <div class="tile g-seo"><span class="mono">WordPress · Technical SEO</span><b>Built to rank</b></div>
+      <div class="tile g-fil"><span class="mono">filamentguidelab.store</span><b>FilamentGuideLab</b></div>
+      <div class="tile g-job"><span class="mono">pakjobhub.com</span><b>PakJobHub</b></div>
+    </div>
+    <div class="hero-shade" aria-hidden="true"></div>
+
+    <div class="wrap hero-in">
+      <div class="avail-row">
+        <span class="avail mono"><span class="dot" aria-hidden="true"></span> Available for new projects</span>
+        <span class="mono">Website &amp; SEO Specialist · Tier 1 markets, USA-first</span>
+      </div>
+      <h1>
+        <span class="line">Websites</span>
+        <span class="line">built to be</span>
+        <span class="line"><em>found.</em></span>
+      </h1>
+      <div class="hero-bottom">
+        <p class="hero-intro">I&rsquo;m <strong>Mansoor Ahmed (MCSE)</strong> — I run four live websites of my own, and I bring the same system to client work: niches and keywords researched for <strong>Tier 1 markets, USA first</strong> — US search volume, US competition and US traffic — then clean WordPress builds, technical SEO checks, and content that earns its place in US search results.</p>
+        <div class="hero-actions">
+          <a class="pill-btn solid" href="#work">See the work ↓</a>
+          <a class="pill-btn outline" href="#contact">Start a project</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marquee-track">
+      <span>WordPress</span><span class="star">✳</span>
+      <span class="outline">Technical SEO</span><span class="star">✳</span>
+      <span>KGR Research</span><span class="star">✳</span>
+      <span class="outline">Low-Competition Niches</span><span class="star">✳</span>
+      <span class="outline">Content Strategy</span><span class="star">✳</span>
+      <span>USA-First SEO</span><span class="star">✳</span>
+      <span class="outline">Site Audits</span><span class="star">✳</span>
+      <span class="outline">Publishing Systems</span><span class="star">✳</span>
+    </div>
+  </div>
+
+  <!-- 01 ABOUT -->
+  <section id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="sec-label mono reveal"><span class="no">(01)</span><span>About</span></div>
+      <h2 id="about-h" class="statement reveal">Most websites are built first and <em>hoped</em> into Google later. I research first — <span class="dim">so every page is built for a search someone is actually making.</span></h2>
+
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>I&rsquo;m <strong>Mansoor Ahmed</strong>, based in Pakistan and publishing for <strong>Tier 1 markets — USA first</strong>, then other English-speaking countries. Niches, keywords and content are screened against US search volume and the competition actually ranking in the US. I don&rsquo;t just build sites for clients — I <strong>own and operate four of my own</strong>, so every technique I offer is one I&rsquo;ve already tested with my own time and money.</p>
+          <p>Tools, senior pet care, 3D-printing guides and jobs — four different niches, one system: find real demand with low competition, build clean, verify everything, then let Search Console data decide the next move.</p>
+          <div class="cred">
+            <div class="badge" aria-hidden="true">MS</div>
+            <div>
+              <b>MCSE — Microsoft Certified Systems Engineer</b>
+              <span>The systems background behind the WordPress, hosting and technical SEO work.</span>
+            </div>
+          </div>
+        </div>
+        <div class="stats reveal" aria-label="At a glance">
+          <div class="stat"><b>4<i>.</i></b><span>Live websites owned &amp; operated</span></div>
+          <div class="stat"><b>4<i>×</i></b><span>Niches — tools, pets, 3D printing, jobs</span></div>
+          <div class="stat"><b>MCSE</b><span>Microsoft Certified Systems Engineer</span></div>
+          <div class="stat"><b>USA<i>→</i></b><span>Tier 1 target market — USA first</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 PORTFOLIO -->
+  <section id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="sec-label mono reveal"><span class="no">(02)</span><span>Portfolio</span></div>
+      <h2 id="work-h" class="reveal">Live sites that <em>earn</em> their traffic.</h2>
+      <p class="sec-intro reveal">Real websites, live right now. Each one is researched, built, written and maintained by me — click through and judge the work yourself.</p>
+
+      <div class="filters reveal" role="group" aria-label="Filter projects">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All sites</button>
+        <button class="chip" type="button" data-filter="tools" aria-pressed="false">Tools</button>
+        <button class="chip" type="button" data-filter="content" aria-pressed="false">Content &amp; guides</button>
+        <button class="chip" type="button" data-filter="jobs" aria-pressed="false">Jobs</button>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="work-rail" id="work-rail">
+        <article class="work-card" data-kind="tools">
+          <div class="browser-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="url">pulseviewer.com</span>
+            <span class="counter"><b>01</b> / 04</span>
+          </div>
+          <div class="work-visual g-pulse">
+            <span class="ghost" aria-hidden="true">Aa</span>
+            <span class="mono">Tools · Unicode &amp; Fonts</span>
+            <h3>PulseViewer</h3>
+          </div>
+          <div class="work-body">
+            <div class="role">Founder · Tools site</div>
+            <p>Free Unicode text and font generators — username combiners, styled-text tools and platform guides for Discord, TikTok, Instagram and more. Custom dark design, built tool-first around real search demand.</p>
+            <div class="tags"><span class="tag">WordPress</span><span class="tag">Elementor</span><span class="tag">Tool SEO</span><span class="tag">Rank Math</span></div>
+            <a class="visit" href="https://pulseviewer.com" target="_blank" rel="noopener">Visit site <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-card" data-kind="content">
+          <div class="browser-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="url">myseniorpetcare.com</span>
+            <span class="counter"><b>02</b> / 04</span>
+          </div>
+          <div class="work-visual g-pet">
+            <span class="ghost" aria-hidden="true">Sr.</span>
+            <span class="mono">Guides · Senior Dogs &amp; Cats</span>
+            <h3>My Senior Pet Care</h3>
+          </div>
+          <div class="work-body">
+            <div class="role">Founder &amp; editor · Pet care guides</div>
+            <p>Warm editorial guides for senior dogs and cats — nutrition, mobility and vet-care topics, written for US pet owners. Strict editorial rules: sourced claims, clear red-flag guidance, no invented credentials.</p>
+            <div class="tags"><span class="tag">GeneratePress</span><span class="tag">Content strategy</span><span class="tag">E-E-A-T</span><span class="tag">YouTube Shorts</span></div>
+            <a class="visit" href="https://myseniorpetcare.com" target="_blank" rel="noopener">Visit site <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-card" data-kind="content">
+          <div class="browser-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="url">filamentguidelab.store</span>
+            <span class="counter"><b>03</b> / 04</span>
+          </div>
+          <div class="work-visual g-fil">
+            <span class="ghost" aria-hidden="true">°C</span>
+            <span class="mono">Guides · 3D Printing Filament</span>
+            <h3>FilamentGuideLab</h3>
+          </div>
+          <div class="work-body">
+            <div class="role">Founder &amp; lead editor · 3D printing</div>
+            <p>Manufacturer-sourced filament settings and care guides — temperatures, drying times, storage and troubleshooting for PLA, PETG, TPU, ABS and more. Every number traced back to a maker&rsquo;s own documentation.</p>
+            <div class="tags"><span class="tag">GeneratePress</span><span class="tag">Technical writing</span><span class="tag">KGR research</span><span class="tag">Video guides</span></div>
+            <a class="visit" href="https://filamentguidelab.store" target="_blank" rel="noopener">Visit site <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+
+        <article class="work-card" data-kind="jobs">
+          <div class="browser-bar">
+            <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="url">pakjobhub.com</span>
+            <span class="counter"><b>04</b> / 04</span>
+          </div>
+          <div class="work-visual g-job">
+            <span class="ghost" aria-hidden="true">PK</span>
+            <span class="mono">Jobs · Scholarships · Pakistan</span>
+            <h3>PakJobHub</h3>
+          </div>
+          <div class="work-body">
+            <div class="role">Founder · Jobs &amp; scholarships</div>
+            <p>Verified government, private, Gulf and remote job listings for Pakistan, plus scholarships — each post with the official apply link checked by hand, branded imagery and English + Urdu summaries.</p>
+            <div class="tags"><span class="tag">WordPress</span><span class="tag">Daily publishing</span><span class="tag">Job schema</span><span class="tag">Bilingual content</span></div>
+            <a class="visit" href="https://pakjobhub.com" target="_blank" rel="noopener">Visit site <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 SERVICES -->
+  <section id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <div class="sec-label mono reveal"><span class="no">(03)</span><span>Services</span></div>
+      <h2 id="svc-h" class="reveal">What I can do <em>for you.</em></h2>
+      <p class="sec-intro reveal">The same work I do on my own sites every week — offered as freelance services, targeted at Tier 1 markets with the USA first: US search demand, US competition, US readers.</p>
+
+      <div class="svc-grid">
+        <article class="svc-card reveal">
+          <div class="svc-top"><span class="num">01</span><span class="mono">Build</span></div>
+          <h3>WordPress website builds</h3>
+          <p>Fast, clean WordPress sites on GeneratePress or Elementor — homepage, category structure, header and footer from one source, mobile-checked before anything goes live.</p>
+          <div class="tags"><span class="tag">GeneratePress</span><span class="tag">Elementor</span><span class="tag">Hostinger</span></div>
+        </article>
+        <article class="svc-card reveal">
+          <div class="svc-top"><span class="num">02</span><span class="mono">Audit · Fix</span></div>
+          <h3>Technical SEO audits &amp; fixes</h3>
+          <p>Broken internal and external links, redirects, sitemaps, robots, image alt text, meta gaps. I crawl the whole site, fix what&rsquo;s broken, then re-crawl to prove it&rsquo;s clean.</p>
+          <div class="tags"><span class="tag">Full-site crawl</span><span class="tag">Redirects</span><span class="tag">Sitemaps</span></div>
+        </article>
+        <article class="svc-card reveal">
+          <div class="svc-top"><span class="num">03</span><span class="mono">Research</span></div>
+          <h3>Niche &amp; keyword research — KGR method</h3>
+          <p>Whole niches and keywords targeted at Tier 1 markets, USA first — where US search volume is high but competition, ranking-site DA/DR and domain age are low. Trends (US) first, then competition checks, so a new site has a genuine chance to rank in the US instead of fighting giants.</p>
+          <div class="tags"><span class="tag">USA-first · Tier 1</span><span class="tag">Niche research</span><span class="tag">Google Trends</span><span class="tag">Semrush</span><span class="tag">KGR &lt; 0.25</span></div>
+        </article>
+        <article class="svc-card reveal">
+          <div class="svc-top"><span class="num">04</span><span class="mono">Write · Publish</span></div>
+          <h3>SEO content &amp; publishing</h3>
+          <p>Researched articles matched to US search intent and written for US readers, built to beat the pages already ranking in the USA — with internal linking, Rank Math optimisation and Google indexing requests handled.</p>
+          <div class="tags"><span class="tag">Search intent</span><span class="tag">Rank Math</span><span class="tag">Indexing</span></div>
+        </article>
+        <article class="svc-card reveal">
+          <div class="svc-top"><span class="num">05</span><span class="mono">Care · Grow</span></div>
+          <h3>Site care &amp; growth</h3>
+          <p>Ongoing publishing schedules, Search Console monitoring, page upgrades based on real queries, and short-form video that links back to your articles.</p>
+          <div class="tags"><span class="tag">Search Console</span><span class="tag">Upgrades</span><span class="tag">Shorts</span></div>
+        </article>
+        <article class="svc-card reveal" style="background:var(--accent-soft);border-color:rgba(255,76,31,.35)">
+          <div class="svc-top"><span class="num">✳</span><span class="mono">Not sure?</span></div>
+          <h3>Start with an honest audit</h3>
+          <p>Tell me about your site and I&rsquo;ll reply with what I&rsquo;d fix first, what it would take — and whether it&rsquo;s worth doing at all.</p>
+          <div class="tags"><a class="visit" href="#contact">Ask me <span class="arr" aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+
+      <div class="svc-cta reveal">
+        Your site could be the <em>next one</em> on this page.
+        <br><a class="pill-btn solid" href="#contact">Book a project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 NICHE RESEARCH -->
+  <section id="niches" aria-labelledby="niche-h">
+    <div class="wrap">
+      <div class="sec-label mono reveal"><span class="no">(04)</span><span>Low-Competition Niche Research · Tier 1 (USA-first)</span></div>
+      <h2 id="niche-h" class="reveal">USA niches where a new site can still <em>win.</em></h2>
+      <p class="sec-intro reveal">This is a specialism in its own right: finding Tier 1 niches — USA first — where real US search demand and US traffic exist, but the sites currently ranking are beatable.</p>
+
+      <div class="niche-layout">
+        <div class="niche-copy reveal">
+          <p>Most people pick a niche by gut feeling, then spend a year fighting established giants. I do it the other way round — <strong>I screen niches by the numbers first</strong>, targeted at <strong>Tier 1 markets, USA first</strong>, using the KGR (Keyword Golden Ratio) method and competition checks, and only then recommend where to build.</p>
+          <p>The opportunities I look for share the same pattern: <strong>high US search volume, low competition, ranking sites with low DA/DR, and young domains</strong> already appearing in US results and pulling US traffic. If a young, low-authority site can rank there today, a well-built new site has a genuine opening.</p>
+          <div class="signals" aria-label="What I screen for">
+            <div class="signal"><span class="arrow" aria-hidden="true">◎</span><div><b>Tier 1 market, USA first</b><span>Every niche is screened for the USA first, then other Tier 1 English-speaking markets — that is where the search volume and traffic value sit.</span></div></div>
+            <div class="signal"><span class="arrow" aria-hidden="true">↑</span><div><b>High US search volume</b><span>Real, sustained US demand — checked on Google Trends (US), not a one-month spike.</span></div></div>
+            <div class="signal"><span class="arrow" aria-hidden="true">↓</span><div><b>Low competition</b><span>Few pages genuinely targeting the topic in US results — KGR under 0.25 is my gold standard.</span></div></div>
+            <div class="signal"><span class="arrow" aria-hidden="true">↓</span><div><b>Low DA / DR ranking sites</b><span>The pages already ranking carry modest domain authority, so they can be out-built.</span></div></div>
+            <div class="signal"><span class="arrow" aria-hidden="true">↓</span><div><b>Young domains in the results</b><span>Recently launched sites ranking — and drawing US traffic — is proof the door is still open for a newcomer.</span></div></div>
+          </div>
+        </div>
+
+        <div class="sheet reveal" aria-label="Example of a niche research report, with niche names hidden">
+          <div class="sheet-head">
+            <span class="mono">Tier 1 (USA-first) niche research — 8 of 42 opportunities screened</span>
+            <span class="mono locked">● Names hidden</span>
+          </div>
+          <div class="sheet-row head" aria-hidden="true">
+            <span>Niche</span><span>Domain age</span><span>DA / DR</span><span>Traffic</span>
+          </div>
+          <div class="sheet-row">
+            <div class="masked-cell"><span class="masked">••••••••••<small>Niche 01 — hidden</small></span></div>
+            <div class="metric" data-label="Domain age"><span class="down">6 months</span></div>
+            <div class="metric" data-label="DA / DR"><span class="down">DA 4 / DR 3</span></div>
+            <div class="metric" data-label="Traffic"><span class="up">122K</span></div>
+          </div>
+          <div class="sheet-row">
+            <div class="masked-cell"><span class="masked">••••••••••<small>Niche 02 — hidden</small></span></div>
+            <div class="metric" data-label="Domain age"><span class="down">11 months</span></div>
+            <div class="metric" data-label="DA / DR"><span class="down">DA 7 / DR 0.7</span></div>
+            <div class="metric" data-label="Traffic"><span class="up">69.4K</span></div>
+          </div>
+          <div class="sheet-row">
+            <div class="masked-cell"><span class="masked">••••••••••<small>Niche 03 — hidden</small></span></div>
+            <div class="metric" data-label="Domain age"><span class="down">8 months</span></div>
+            <div class="metric" data-label="DA / DR"><span class="down">DA 8 / DR 15</span></div>
+            <div class="metric" data-label="Traffic"><span class="up">21K</span></div>
+          </div>
+          <div class="sheet-row">
+            <div class="masked-cell"><span class="masked">••••••••••<small>Niche 04 — hidden</small></span></div>
+            <div class="metric" data-label="Domain age"><span class="down">8 months</span></div>
+            <div class="metric" data-label="DA / DR"><span class="down">DA / DR 1.3</span></div>
+            <div class="metric" data-label="Traffic"><span class="up">109K</span></div>
+          </div>
+          <div class="sheet-row">
+            <div class="masked-cell"><span class="masked">••••••••••<small>Niche 05 — hidden</small></span></div>
+            <div class="metric" data-label="Domain age"><span class="down">5 months</span></div>
+            <div class="metric" data-label="DA / DR"><span class="down">DA 1 / DR 0.1</span></div>
+            <div class="metric" data-label="Traffic"><span class="up">113K</span></div>
+          </div>
+          <div class="sheet-row">
+            <div class="masked-cell"><span class="masked">••••••••••<small>Niche 06 — hidden</small></span></div>
+            <div class="metric" data-label="Domain age"><span class="down">3 months</span></div>
+            <div class="metric" data-label="DA / DR"><span class="down">DA 6 / DR 28</span></div>
+            <div class="metric" data-label="Traffic"><span class="up">180K</span></div>
+          </div>
+          <div class="sheet-row">
+            <div class="masked-cell"><span class="masked">••••••••••<small>Niche 07 — hidden</small></span></div>
+            <div class="metric" data-label="Domain age"><span class="down">7 months</span></div>
+            <div class="metric" data-label="DA / DR"><span class="down">DA 8 / DR 4</span></div>
+            <div class="metric" data-label="Traffic"><span class="up">131K</span></div>
+          </div>
+          <div class="sheet-row">
+            <div class="masked-cell"><span class="masked">••••••••••<small>Niche 08 — hidden</small></span></div>
+            <div class="metric" data-label="Domain age"><span class="down">2 months</span></div>
+            <div class="metric" data-label="DA / DR"><span class="down">DA 3 / DR 1</span></div>
+            <div class="metric" data-label="Traffic"><span class="up">27.8K</span></div>
+          </div>
+          <div class="sheet-note">
+            <strong>Why the names are hidden:</strong> a low-competition niche only stays low-competition while few people know about it. These are real figures from my Tier 1 (USA-first) research — young domains, low DA/DR, serious traffic, including US traffic in the screened examples. The niche names themselves are shared only in a private report with the client, never published.
+            <br><a class="pill-btn solid" href="mailto:m.kayani9908@gmail.com?subject=USA%20niche%20research%20report%20—%20Mansoor%20Ahmed%20portfolio">Request a USA niche report</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 PHILOSOPHY -->
+  <section id="philosophy" aria-labelledby="phil-h">
+    <div class="wrap">
+      <div class="sec-label mono reveal"><span class="no">(05)</span><span>Philosophy</span></div>
+      <h2 id="phil-h" class="reveal">Quality over <em>quantity,</em> always.</h2>
+
+      <div class="principles">
+        <div class="principle reveal">
+          <span class="num">/ 01</span>
+          <h3>Demand before <em>pages</em></h3>
+          <p>No page gets built on a guess. If people aren&rsquo;t searching for it — or the competition is unbeatable — I&rsquo;ll say so plainly instead of billing you for it.</p>
+        </div>
+        <div class="principle reveal">
+          <span class="num">/ 02</span>
+          <h3>No invented <em>claims</em></h3>
+          <p>No keyword stuffing, no fake credentials, no numbers I can&rsquo;t source. What&rsquo;s on the page is what I can stand behind — on my sites and on yours.</p>
+        </div>
+        <div class="principle reveal">
+          <span class="num">/ 03</span>
+          <h3>Verify, then <em>publish</em></h3>
+          <p>Every link opened, mobile and desktop checked, images and meta reviewed. One failed check means it doesn&rsquo;t go live — that gate is not negotiable.</p>
+        </div>
+        <div class="principle reveal">
+          <span class="num">/ 04</span>
+          <h3>Data decides <em>next</em></h3>
+          <p>Search Console shows what&rsquo;s gaining impressions. That&rsquo;s where the next hour goes — upgrading winners, not spraying new pages and hoping.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 WORKFLOW -->
+  <section id="workflow" aria-labelledby="flow-h">
+    <div class="wrap">
+      <div class="sec-label mono reveal"><span class="no">(06)</span><span>Workflow</span></div>
+      <h2 id="flow-h" class="reveal">How the work <em>flows.</em></h2>
+      <p class="sec-intro reveal">No guesswork, no bulk low-value content. Every page passes the same gates my own sites do.</p>
+
+      <div class="steps">
+        <div class="step reveal">
+          <div class="num">1</div>
+          <h3>Research <em>first</em></h3>
+          <p>US demand and competition checked before a page is planned — Tier 1 markets, USA first. If a topic can&rsquo;t rank there, you hear it from me before you pay for it.</p>
+        </div>
+        <div class="step reveal">
+          <div class="num">2</div>
+          <h3>Build <em>clean</em></h3>
+          <p>One-source header, footer and menus, sensible URLs, fast templates — structure that doesn&rsquo;t break six months later.</p>
+        </div>
+        <div class="step reveal">
+          <div class="num">3</div>
+          <h3>Verify <em>everything</em></h3>
+          <p>Links, layout, images, meta, indexing. A full check on mobile and desktop before anything is called done.</p>
+        </div>
+        <div class="step reveal">
+          <div class="num">4</div>
+          <h3>Measure &amp; <em>improve</em></h3>
+          <p>Real query data decides the next move — upgrade pages that are climbing, cut what isn&rsquo;t working.</p>
+        </div>
+      </div>
+
+      <div class="toolkit reveal">
+        <span class="mono">Daily toolkit</span>
+        <div class="tool-list">
+          <span class="tool">WordPress</span>
+          <span class="tool">GeneratePress</span>
+          <span class="tool">Elementor</span>
+          <span class="tool">Rank Math</span>
+          <span class="tool">Google Search Console</span>
+          <span class="tool">Google Trends</span>
+          <span class="tool">Semrush</span>
+          <span class="tool">Hostinger</span>
+          <span class="tool">LiteSpeed</span>
+          <span class="tool">KGR research</span>
+          <span class="tool">Technical audits</span>
+          <span class="tool">YouTube Shorts</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 CONTACT -->
+  <section id="contact" class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="sec-label mono reveal"><span class="no">(07)</span><span>Contact</span></div>
+      <h2 id="contact-h" class="reveal">Let&rsquo;s build something that <em>ranks.</em></h2>
+      <p class="sec-intro reveal">Building for the USA or another Tier 1 market — or have a site that needs fixing? Tell me what you&rsquo;re working on and I&rsquo;ll reply with an honest take: what I&rsquo;d do, what it would take, and whether it&rsquo;s worth doing at all.</p>
+
+      <div class="email-card reveal">
+        <div>
+          <div class="mono">Email me at</div>
+          <div class="addr" id="email-addr">m.kayani9908<em>@gmail.com</em></div>
+          <div class="copy-status" id="copy-status" role="status" aria-live="polite"></div>
+        </div>
+        <button class="copy-btn" type="button" id="copy-email">Copy email</button>
+      </div>
+
+      <div class="contact-actions reveal">
+        <a class="pill-btn solid" href="mailto:m.kayani9908@gmail.com?subject=Project%20enquiry%20—%20Mansoor%20Ahmed%20portfolio">Start a project ↗</a>
+        <a class="pill-btn outline" href="https://www.linkedin.com/in/mansoor-ahmed-9ab742457/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-name">Mansoor <em>Ahmed</em></div>
+    <div class="foot-row">
+      <span class="mono">© <span id="year">2026</span> Mansoor Ahmed (MCSE) · Pakistan · Tier 1 markets, USA-first</span>
+      <span class="local-time mono"><span class="dot" aria-hidden="true"></span> PKT <span id="local-time">--:--:--</span></span>
+      <div class="foot-links">
+        <a href="https://pulseviewer.com" target="_blank" rel="noopener">PulseViewer</a>
+        <a href="https://myseniorpetcare.com" target="_blank" rel="noopener">MySeniorPetCare</a>
+        <a href="https://filamentguidelab.store" target="_blank" rel="noopener">FilamentGuideLab</a>
+        <a href="https://pakjobhub.com" target="_blank" rel="noopener">PakJobHub</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- bottom scroll timeline -->
+<div class="timeline" aria-hidden="false">
+  <span class="tc"><span class="dot" aria-hidden="true"></span><span id="scroll-pct">00%</span></span>
+  <div class="track">
+    <div class="fill" id="timeline-fill"></div>
+    <div class="marks">
+      <a class="mark" href="#top" style="left:2%"><span>Intro</span></a>
+      <a class="mark" href="#about" style="left:18%"><span>About</span></a>
+      <a class="mark" href="#work" style="left:36%"><span>Portfolio</span></a>
+      <a class="mark" href="#services" style="left:53%"><span>Services</span></a>
+      <a class="mark" href="#niches" style="left:68%"><span>Niches</span></a>
+      <a class="mark" href="#workflow" style="left:84%"><span>Workflow</span></a>
+      <a class="mark" href="#contact" style="left:97%"><span>Contact</span></a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Marquee: duplicate content for a seamless loop
+  var track = document.getElementById('marquee-track');
+  if (track) track.innerHTML += track.innerHTML;
+
+  // Reveal on scroll
+  var revealEls = document.querySelectorAll('.reveal');
+  if (reduced || !('IntersectionObserver' in window)) {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(function(el){ io.observe(el); });
+  }
+
+  // Portfolio filter
+  var chips = document.querySelectorAll('.chip[data-filter]');
+  var cards = document.querySelectorAll('.work-card[data-kind]');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var f = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      cards.forEach(function(card){
+        card.hidden = !(f === 'all' || card.getAttribute('data-kind') === f);
+      });
+      var rail = document.getElementById('work-rail');
+      if (rail) rail.scrollTo({ left: 0, behavior: reduced ? 'auto' : 'smooth' });
+    });
+  });
+
+  // Copy email
+  var btn = document.getElementById('copy-email');
+  var status = document.getElementById('copy-status');
+  var addr = 'm.kayani9908@gmail.com';
+  btn.addEventListener('click', function(){
+    function done(ok){
+      status.textContent = ok ? 'Copied — paste it anywhere.' : 'Copy failed — the address is shown above.';
+      setTimeout(function(){ status.textContent = ''; }, 3500);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(addr).then(function(){ done(true); }, function(){ done(false); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = addr; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { done(document.execCommand('copy')); } catch(e){ done(false); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // Bottom timeline progress + hero tile parallax
+  var fill = document.getElementById('timeline-fill');
+  var pct = document.getElementById('scroll-pct');
+  var tiles = document.getElementById('hero-tiles');
+  var ticking = false;
+  function onScroll(){
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+    fill.style.width = (p * 100) + '%';
+    pct.textContent = ('0' + Math.round(p * 100)).slice(-2) + '%';
+    if (tiles && !reduced && window.scrollY < window.innerHeight * 1.2) {
+      tiles.style.transform = 'translate(-50%, calc(-50% + ' + (window.scrollY * 0.22) + 'px)) rotate(-4deg)';
+    }
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
+  }, { passive: true });
+  onScroll();
+
+  // Cursor ring follows pointer (fine pointers only)
+  var ring = document.getElementById('cursor-ring');
+  if (ring && window.matchMedia('(pointer:fine)').matches && !reduced) {
+    var rx = -100, ry = -100, tx = -100, ty = -100;
+    document.addEventListener('mousemove', function(e){ tx = e.clientX; ty = e.clientY; });
+    (function loop(){
+      rx += (tx - rx) * 0.16; ry += (ty - ry) * 0.16;
+      ring.style.left = rx + 'px'; ring.style.top = ry + 'px';
+      requestAnimationFrame(loop);
+    })();
+  } else if (ring) {
+    ring.style.display = 'none';
+  }
+
+  // Live Pakistan time in footer
+  var timeEl = document.getElementById('local-time');
+  function tickTime(){
+    try {
+      timeEl.textContent = new Date().toLocaleTimeString('en-GB', {
+        timeZone: 'Asia/Karachi', hour: '2-digit', minute: '2-digit', second: '2-digit'
+      });
+    } catch(e) {
+      timeEl.textContent = new Date().toLocaleTimeString('en-GB');
+    }
+  }
+  tickTime();
+  setInterval(tickTime, 1000);
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
